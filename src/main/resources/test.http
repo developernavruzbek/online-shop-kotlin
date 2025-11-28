@@ -1,0 +1,24 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+###
+
+GET http://localhost:8080/api/category
+Accept: application/json
+###
+POST http://localhost:8080/api/category
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Mevalar ",
+  "description": "Mevalar mahsulotlari",
+  "order": 4
+
+}
+
+
+###
+GET http://localhost:8080/api/category/1
+Accept: application/json
